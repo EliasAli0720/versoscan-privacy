@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4W9M9WS9S4.com.finecore.birdlife"],
+        "components": [
+          { "/": "/twowings/invite", "comment": "Two Wings pair invite" },
+          { "/": "/twowings/invite/", "comment": "Two Wings pair invite" }
+        ]
+      }
+    ]
+  }
+}
